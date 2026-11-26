@@ -8,7 +8,7 @@
   var ENQUIRY_ENDPOINT = '';
   var WHATSAPP_NUMBER = '';
   var PHONE = '';
-  var EMAIL = '';
+  var EMAIL = 'italiantaxiservicess@gmail.com';
 
   // contact methods: only shown as live when a real value is configured
   function live(key, text, href) {
